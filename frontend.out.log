@@ -1,0 +1,92 @@
+
+> @figma/my-make-file@0.0.1 dev
+> vite --host 127.0.0.1 --port 5173
+
+
+  [32m[1mVITE[22m v6.3.5[39m  [2mready in [0m[1m1297[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m5173[22m/[39m
+[2m8:26:46 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewSetup.tsx, /src/styles/index.css[22m
+[2m8:27:04 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m8:27:15 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewSetup.tsx, /src/styles/index.css[22m
+[2m8:33:24 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles/index.css, /@fs/C:\AI interview\AI interview\src\app\pages\InterviewSetup.tsx, /@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx[22m
+[2m8:33:46 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewSetup.tsx, /src/styles/index.css[22m
+[2m8:34:11 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m8:34:53 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m8:39:27 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m8:45:27 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles/index.css, /@fs/C:\AI interview\AI interview\src\app\pages\InterviewSetup.tsx, /@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx[22m
+[2m8:45:34 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewSetup.tsx, /src/styles/index.css[22m
+[2m8:45:56 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m8:46:06 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:01:55 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles/index.css[22m
+[2m9:01:55 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/lib/api.ts[22m
+[2m9:01:55 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\DashboardHome.tsx, /src/styles/index.css[22m
+[2m9:01:55 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\components\ui.tsx, /src/styles/index.css[22m
+[2m9:01:55 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewChat.tsx, /src/styles/index.css[22m
+[2m9:01:55 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\DashboardHome.tsx, /src/styles/index.css[22m
+[2m9:01:55 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\LandingPage.tsx, /src/styles/index.css[22m
+[2m9:01:55 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\Analytics.tsx, /src/styles/index.css[22m
+[2m9:01:55 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\Layouts.tsx, /src/styles/index.css[22m
+[2m9:01:55 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewResults.tsx, /src/styles/index.css[22m
+[2m9:01:55 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:01:55 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewSetup.tsx, /src/styles/index.css[22m
+[2m9:01:55 am[22m [36m[1m[vite][22m[39m [32m.env changed, restarting server...[39m
+[2m9:01:56 am[22m [36m[1m[vite][22m[39m server restarted.
+[2m9:15:15 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles/index.css, /@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /@fs/C:\AI interview\AI interview\src\app\pages\InterviewSetup.tsx[22m
+[2m9:15:16 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewSetup.tsx, /src/styles/index.css[22m
+[2m9:15:17 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewSetup.tsx, /src/styles/index.css[22m
+[2m9:15:18 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewSetup.tsx, /src/styles/index.css[22m
+[2m9:15:20 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:15:21 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:15:23 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:15:24 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:15:26 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:15:26 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:15:27 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:15:27 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:15:27 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:15:28 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:15:28 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:15:32 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:15:32 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:21:09 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:21:09 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:21:09 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:21:10 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:21:10 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:21:10 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:21:11 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:21:11 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:21:13 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:21:14 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:21:16 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:21:40 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:21:43 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:21:44 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:21:45 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:21:50 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewSetup.tsx, /src/styles/index.css[22m
+[2m9:25:35 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:25:38 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:25:40 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:25:41 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:25:45 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:25:46 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:25:59 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:29:40 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:29:40 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles/index.css, /@fs/C:\AI interview\AI interview\src\app\pages\InterviewChat.tsx, /@fs/C:\AI interview\AI interview\src\app\pages\DashboardHome.tsx, /@fs/C:\AI interview\AI interview\src\app\pages\Analytics.tsx, /@fs/C:\AI interview\AI interview\src\app\pages\InterviewResults.tsx, /@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /@fs/C:\AI interview\AI interview\src\app\pages\InterviewSetup.tsx[22m
+[2m9:29:41 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:29:43 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:29:47 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:29:52 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:29:54 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:29:57 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:29:58 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:29:58 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:30:09 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:30:20 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:30:27 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:30:41 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:31:33 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:31:36 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /src/styles/index.css[22m
+[2m9:31:38 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\AI interview\AI interview\src\app\pages\InterviewSetup.tsx, /src/styles/index.css[22m
+[2m9:43:00 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles/index.css, /@fs/C:\AI interview\AI interview\src\app\pages\InterviewChat.tsx, /@fs/C:\AI interview\AI interview\src\app\pages\DashboardHome.tsx, /@fs/C:\AI interview\AI interview\src\app\pages\Analytics.tsx, /@fs/C:\AI interview\AI interview\src\app\pages\InterviewResults.tsx, /@fs/C:\AI interview\AI interview\src\app\pages\InterviewVoice.tsx, /@fs/C:\AI interview\AI interview\src\app\pages\InterviewSetup.tsx[22m
